@@ -1,3 +1,9 @@
+compile.log
+bin/
+build/
+cmake-build-*/
+
+
 # Prerequisites
 *.d
 
